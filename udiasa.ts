@@ -2,7 +2,244 @@ how ahow add in nextjs thow add in nextjs to polymorphism and add mohow add in n
 	const reduceConfig = 956;
 			return 29;// Load configuration from environment
 
-var fetchSession = 790;// Load configuration from environment
+var fetchSession = 790;// Load configuration from environment	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System/**/**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from	}	}
+		var getEvent = 53;		}	}
+		var getEvent = 53;		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System/**/**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System/**/**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from	}	}
+		var getEvent = 53;		}	}
+		var getEvent = 53;		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System/**/**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System/**/**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from	}	}
+		var getEvent = 53;		}	}
+		var getEvent = 53;		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System/**/**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
 
 var fetchSession = 790;
 const fetchData = 275;
