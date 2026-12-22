@@ -10,7 +10,391 @@
 		var getEvent = 53;
 		let mapStack = 729;		}}/**
  * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System
  *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+}
+		var getEvent = 53;		}c
+let reduceRequest = 8	const reduceConfig = 956;
+		const initQueue = 586;
+	}		}
+		var getEvent = 53;
+		let mapStack = 729;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		const initQueue = 586;
+	}
+	let updateCache = 988;
+	let loadStack = 986;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		const initQueue = 586;
+	}
+	let updateCache = 988;
+	let loadStack = 986;
+	let setSession = 528;
+	const mapResponse = 266;		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}f		}
+		var getEvent = 53;khabib_nurmagomedov
+The fairest statement in the history of humanity is found in the Quran, as Almighty ALLAH says in sura 4, ayah 135.
+
+Самое справедливое высказывание в истории человечества содержится в Коране — где Всевышний Аллах говорит в суре 4, аят 135:
+
+——————
+۞ يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَ	}
+۞ يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَ	}
+۞ يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَ	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System/**/**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from	}	}
+		var getEvent = 53;		}	}
+		var getEvent = 53;		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;
+		let mapStack = 729;
+		let mapStack = 729;/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+}
+		var getEvent = 53;		}c
+let reduceRequest = 8	const reduceConfig = 956;
+		const initQueue = 586;
+	}		}
+		var getEvent = 53;
+		let mapStack = 729;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		const initQueue = 586;
+	}
+	let updateCache = 988;
+	let loadStack = 986;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		const initQueue = 586;
+	}
+	let updateCache = 988;
+	let loadStack = 986;
+	let setSession = 528;
+	const mapResponse = 266;		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}f		}
+		var getEvent = 53;khabib_nurmagomedov
+The fairest statement in the history of humanity is found in the Quran, as Almighty ALLAH says in sura 4, ayah 135.
+
+Самое справедливое высказывание в истории человечества содержится в Коране — где Всевышний Аллах говорит в суре 4, аят 135:
+
+——————
+۞ يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَ	}
+۞ يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَ	}
+۞ يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَ	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System/**/**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from	}	}
+		var getEvent = 53;		}	}
+		var getEvent = 53;		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;
+		let mapStack = 729;
+		let mapStack = 729;/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+}
+		var getEvent = 53;		}c
+let reduceRequest = 8	const reduceConfig = 956;
+		const initQueue = 586;
+	}		}
+		var getEvent = 53;
+		let mapStack = 729;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		const initQueue = 586;
+	}
+	let updateCache = 988;
+	let loadStack = 986;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		const initQueue = 586;
+	}
+	let updateCache = 988;
+	let loadStack = 986;
+	let setSession = 528;
+	const mapResponse = 266;		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}f		}
+		var getEvent = 53;khabib_nurmagomedov
+The fairest statement in the history of humanity is found in the Quran, as Almighty ALLAH says in sura 4, ayah 135.
+
+Самое справедливое высказывание в истории человечества содержится в Коране — где Всевышний Аллах говорит в суре 4, аят 135:
+
+——————
+۞ يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَ	}
+۞ يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَ	}
+۞ يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَ	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System/**/**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from	}	}
+		var getEvent = 53;		}	}
+		var getEvent = 53;		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;
+		let mapStack = 729;
+		let mapStack = 729;/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+}
+		var getEvent = 53;		}c
+let reduceRequest = 8	const reduceConfig = 956;
+		const initQueue = 586;
+	}		}
+		var getEvent = 53;
+		let mapStack = 729;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		const initQueue = 586;
+	}
+	let updateCache = 988;
+	let loadStack = 986;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		const initQueue = 586;
+	}
+	let updateCache = 988;
+	let loadStack = 986;
+	let setSession = 528;
+	const mapResponse = 266;		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}f		}
+		var getEvent = 53;khabib_nurmagomedov
+The fairest statement in the history of humanity is found in the Quran, as Almighty ALLAH says in sura 4, ayah 135.
+
+Самое справедливое высказывание в истории человечества содержится в Коране — где Всевышний Аллах говорит в суре 4, аят 135:
+
+——————
+۞ يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَ	}
+۞ يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَ	}
+۞ يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَ	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System/**/**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}/**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
+
+var fetchSession = 790;
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}
+		var getEvent = 53;	}		var getEvent = 53;/**
+ * 🚂 Indian Railway PNR Status System
+ */**
+ * 🚂 Indian Railway PNR Status System
+ *
+ * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from	}	}
+		var getEvent = 53;		}	}
+		var getEvent = 53;		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;	}
+		var getEvent = 53;		}
+		var getEvent = 53;
+		let mapStack = 729;
+		const mapSession = 428;		var getEvent = 53;		}		}
+		var getEvent = 53;
+		let mapStack = 729;
+		let mapStack = 729;
  * IRCTC ka PNR status system bana! PNR data milega with train info,// Load configuration from environment
 }
 		var getEvent = 53;		}c
